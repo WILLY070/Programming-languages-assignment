@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1738932989 source:c:\users\hp\desktop\c programs\arrays\main.c
+	<stdio.h>
+	<stdlib.h>
+
